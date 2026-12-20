@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #050505;
+  --surface: #0d0d0d;
+  --primary: #00ff94;
+  --secondary: #c8ff00;
+  --line: #1f1f1f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: #d4d4d4;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff94;
+}
+
+::selection {
+  background: rgba(0, 255, 148, 0.25);
+  color: #fff;
+}
+
+@layer utilities {
+  .text-phosphor {
+    color: #00ff94;
+  }
+
+  .text-secondary-phosphor {
+    color: #c8ff00;
+  }
+
+  .bg-surface {
+    background: #0d0d0d;
+  }
+
+  .bg-surface2 {
+    background: #141414;
+  }
+
+  .border-line {
+    border-color: #1f1f1f;
+  }
+
+  .card {
+    background: #0d0d0d;
+    border: 1px solid #1a1a1a;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+
+  .card:hover {
+    border-color: #00ff9433;
+    background: #111111;
+  }
+
+  .card-hover {
+    transition: all 0.25s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-2px);
+    border-color: rgba(0, 255, 148, 0.3);
+  }
+
+  .phosphor-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #00ff94;
+    box-shadow: 0 0 8px rgba(0, 255, 148, 0.6);
+  }
+
+  .phosphor-line {
+    background: linear-gradient(90deg, transparent, #00ff94, transparent);
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    font-size: 11px;
+    border: 1px solid #1f1f1f;
+    background: #0a0a0a;
+    color: #888;
+    border-radius: 4px;
+    transition: all 0.15s ease;
+  }
+
+  .tag:hover {
+    border-color: #00ff9444;
+    color: #00ff94;
+  }
+
+  .section-label {
+    font-family: var(--font-jetbrains), monospace;
+    font-size: 12px;
+    color: #00ff94;
+    letter-spacing: 0.05em;
+  }
+
+  .mono {
+    font-family: var(--font-jetbrains), monospace;
+  }
+}
+
+/* Grid background - very subtle */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* RTL */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .ltr-flip {
+  transform: scaleX(-1);
+}
