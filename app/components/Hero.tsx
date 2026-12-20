@@ -163,12 +163,7 @@ export default function Hero() {
                   transition={{ duration: 0.5, delay: 0.45 }}
                   className="mt-6 flex gap-2"
                 >
-                  {[
-                    { icon: Github, href: personal.github, label: "GitHub" },
-                    { icon: Linkedin, href: personal.linkedin, label: "LinkedIn" },
-                    { icon: Mail, href: `mailto:${personal.email}`, label: "Email" },
-                    { icon: Phone, href: `tel:${personal.phone}`, label: "Phone" },
-                  ].map((s, i) => (
+                  {[...].map((s, i) => (
                     <a
                       key={i}
                       href={s.href}
