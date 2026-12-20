@@ -60,7 +60,7 @@ export default function Education() {
                 <div className="mt-4 flex items-center gap-3 rounded-md border border-line bg-surface px-3 py-2">
                   <Star className="h-4 w-4 text-phosphor" />
                   <span className="text-xs text-white/40">
-                    {lang === "en" ? "GPA" : "المعدل"}: {" "}
+                    {lang === "en" ? "GPA" : "المعدل"}:{" "}
                     <span className="font-semibold text-phosphor">{edu.gpa}</span>
                   </span>
                 </div>
